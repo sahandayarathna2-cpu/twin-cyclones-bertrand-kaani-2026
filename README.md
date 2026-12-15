@@ -7,10 +7,7 @@
 
 High-resolution (`350 DPI`) Python synoptic, dynamical, and statistical research suite investigating the rare near-equatorial **Twin Tropical Cyclones Bertrand (Southern Hemisphere, clockwise)** and **Kaani (Northern Hemisphere, counter-clockwise)** over the Indian Ocean during **7–10 December 2026** (primary EUMETSAT Meteosat-9 showcase epoch: **Wednesday 9 December 2026, 12:00 UTC**).
 
-## Full Academic Manuscript (Fish-Model IMRaD Structure)
-
-- **Typeset Journal PDF (11 pages):** [`reports/Twin_Cyclones_Bertrand_Kaani_Academic_Paper.pdf`](reports/Twin_Cyclones_Bertrand_Kaani_Academic_Paper.pdf)
-- **Editable Microsoft Word Manuscript (`.docx`):** [`reports/Twin_Cyclones_Bertrand_Kaani_Academic_Paper.docx`](reports/Twin_Cyclones_Bertrand_Kaani_Academic_Paper.docx)
+**Author:** **L.P.T.S. Dayarathna** — *Postgraduate Institute of Agriculture, University of Peradeniya, Sri Lanka*
 
 ---
 
@@ -52,14 +49,11 @@ twin-cyclones-analysis/
 ├── data/
 │   ├── indian_ocean_20261209_12z.npz   # Cached subsetted operational NWP fields & 4-day tracks
 │   └── meteosat9_20261209.jpg          # EUMETSAT Meteosat-9 SEVIRI IODC (45.5°E) scene
-├── figures/
-│   ├── 01_bertrand_kaani_10m_wind_synoptic_analysis.png
-│   ├── 02_bertrand_kaani_dynamical_quad_analysis.png
-│   ├── 03_bertrand_kaani_temporal_evolution.png
-│   └── 04_bertrand_kaani_statistical_verification.png
-└── reports/
-    ├── Twin_Cyclones_Bertrand_Kaani_Academic_Paper.pdf
-    └── Twin_Cyclones_Bertrand_Kaani_Academic_Paper.docx
+└── figures/
+    ├── 01_bertrand_kaani_10m_wind_synoptic_analysis.png
+    ├── 02_bertrand_kaani_dynamical_quad_analysis.png
+    ├── 03_bertrand_kaani_temporal_evolution.png
+    └── 04_bertrand_kaani_statistical_verification.png
 ```
 
 ---

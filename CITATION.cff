@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this analysis, dataset, or software, please cite it as below."
+type: software
+title: "Inter-Hemispheric Dynamical Coupling and Near-Equatorial Intensification of Twin Tropical Cyclones Bertrand and Kaani in the Indian Ocean (December 2026)"
+authors:
+  - family-names: "Dayarathna"
+    given-names: "L.P.T.S."
+    affiliation: "Postgraduate Institute of Agriculture, University of Peradeniya, Sri Lanka"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/sahandayarathna2-cpu/twin-cyclones-bertrand-kaani-2026"
+keywords:
+  - twin tropical cyclones
+  - equatorial cyclogenesis
+  - Cyclone Bertrand
+  - Cyclone Kaani
+  - EUMETSAT Meteosat-9
+  - NOAA GFS
+  - ECMWF IFS
+  - Indian Ocean
