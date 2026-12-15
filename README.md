@@ -1,5 +1,6 @@
 # Inter-Hemispheric Dynamical Coupling of Equatorial Twin Tropical Cyclones Bertrand & Kaani (Indian Ocean, December 2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25224957.svg)](https://doi.org/10.5281/zenodo.25224957)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![Data: NOAA GFS & ECMWF IFS](https://img.shields.io/badge/NWP_Data-NOAA_GFS_0.25%C2%B0_%26_ECMWF_IFS_0.25%C2%B0-0284C7)
 ![Satellite: EUMETSAT Meteosat-9](https://img.shields.io/badge/Satellite-EUMETSAT_Meteosat--9_IODC_(45.5%C2%B0E)-0F172A)
@@ -7,7 +8,9 @@
 
 High-resolution (`350 DPI`) Python synoptic, dynamical, and statistical research suite investigating the rare near-equatorial **Twin Tropical Cyclones Bertrand (Southern Hemisphere, clockwise)** and **Kaani (Northern Hemisphere, counter-clockwise)** over the Indian Ocean during **7–10 December 2026** (primary EUMETSAT Meteosat-9 showcase epoch: **Wednesday 9 December 2026, 12:00 UTC**).
 
-**Author:** **L.P.T.S. Dayarathna** — *Postgraduate Institute of Agriculture, University of Peradeniya, Sri Lanka*
+- **Author:** **L.P.T.S. Dayarathna** — *Postgraduate Institute of Agriculture, University of Peradeniya, Sri Lanka*
+- **Published Paper (Zenodo DOI):** [https://doi.org/10.5281/zenodo.25224957](https://doi.org/10.5281/zenodo.25224957)
+- **Full Manuscript PDF (11 pages):** [`reports/Twin_Cyclones_Bertrand_Kaani_Academic_Paper.pdf`](reports/Twin_Cyclones_Bertrand_Kaani_Academic_Paper.pdf)
 
 ---
 
@@ -49,11 +52,13 @@ twin-cyclones-analysis/
 ├── data/
 │   ├── indian_ocean_20261209_12z.npz   # Cached subsetted operational NWP fields & 4-day tracks
 │   └── meteosat9_20261209.jpg          # EUMETSAT Meteosat-9 SEVIRI IODC (45.5°E) scene
-└── figures/
-    ├── 01_bertrand_kaani_10m_wind_synoptic_analysis.png
-    ├── 02_bertrand_kaani_dynamical_quad_analysis.png
-    ├── 03_bertrand_kaani_temporal_evolution.png
-    └── 04_bertrand_kaani_statistical_verification.png
+├── figures/
+│   ├── 01_bertrand_kaani_10m_wind_synoptic_analysis.png
+│   ├── 02_bertrand_kaani_dynamical_quad_analysis.png
+│   ├── 03_bertrand_kaani_temporal_evolution.png
+│   └── 04_bertrand_kaani_statistical_verification.png
+└── reports/
+    └── Twin_Cyclones_Bertrand_Kaani_Academic_Paper.pdf
 ```
 
 ---
@@ -74,6 +79,25 @@ python plot_figure_4_statistics.py
 # 3. Generate the publication-grade PDF and Word (.docx) manuscripts
 python generate_research_reports.py
 ```
+
+## How to Cite
+
+> **L.P.T.S. Dayarathna** (2026). *Inter-Hemispheric Dynamical Coupling and Near-Equatorial Intensification of Twin Tropical Cyclones Bertrand and Kaani in the Indian Ocean (December 2026)*. Zenodo. https://doi.org/10.5281/zenodo.25224957
+
+```bibtex
+@techreport{Dayarathna2026TwinCyclones,
+  author      = {{L.P.T.S. Dayarathna}},
+  title       = {Inter-Hemispheric Dynamical Coupling and Near-Equatorial Intensification of Twin Tropical Cyclones Bertrand and Kaani in the Indian Ocean (December 2026)},
+  institution = {Postgraduate Institute of Agriculture, University of Peradeniya, Sri Lanka},
+  publisher   = {Zenodo},
+  year        = {2026},
+  month       = dec,
+  doi         = {10.5281/zenodo.25224957},
+  url         = {https://doi.org/10.5281/zenodo.25224957}
+}
+```
+
+---
 
 ## Data Sources & Attribution
 

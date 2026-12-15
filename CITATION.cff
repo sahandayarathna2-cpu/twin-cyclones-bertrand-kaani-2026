@@ -1,14 +1,16 @@
 cff-version: 1.2.0
-message: "If you use this analysis, dataset, or software, please cite it as below."
+message: "If you use this research, dataset, or software, please cite it using the metadata below."
 type: software
 title: "Inter-Hemispheric Dynamical Coupling and Near-Equatorial Intensification of Twin Tropical Cyclones Bertrand and Kaani in the Indian Ocean (December 2026)"
 authors:
-  - family-names: "Dayarathna"
-    given-names: "L.P.T.S."
-    affiliation: "Postgraduate Institute of Agriculture, University of Peradeniya, Sri Lanka"
+  - name: "L.P.T.S. Dayarathna"
+    location: "Postgraduate Institute of Agriculture, University of Peradeniya"
+    country: "LK"
+doi: "10.5281/zenodo.25224957"
+url: "https://doi.org/10.5281/zenodo.25224957"
+repository-code: "https://github.com/sahandayarathna2-cpu/twin-cyclones-bertrand-kaani-2026"
 date-released: "2026-12-15"
 license: MIT
-repository-code: "https://github.com/sahandayarathna2-cpu/twin-cyclones-bertrand-kaani-2026"
 keywords:
   - twin tropical cyclones
   - equatorial cyclogenesis
@@ -18,3 +20,18 @@ keywords:
   - NOAA GFS
   - ECMWF IFS
   - Indian Ocean
+preferred-citation:
+  type: report
+  title: "Inter-Hemispheric Dynamical Coupling and Near-Equatorial Intensification of Twin Tropical Cyclones Bertrand and Kaani in the Indian Ocean (December 2026)"
+  authors:
+    - name: "L.P.T.S. Dayarathna"
+      location: "Postgraduate Institute of Agriculture, University of Peradeniya"
+      country: "LK"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25224957"
+  url: "https://doi.org/10.5281/zenodo.25224957"
+  institution:
+    name: "Postgraduate Institute of Agriculture, University of Peradeniya, Sri Lanka"
+  publisher:
+    name: "Zenodo"
