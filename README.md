@@ -1,10 +1,10 @@
 # Inter-Hemispheric Dynamical Coupling of Equatorial Twin Tropical Cyclones Bertrand & Kaani (Indian Ocean, December 2026)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25224957.svg)](https://doi.org/10.5281/zenodo.25224957)
+[![DOI: 10.5281/zenodo.25224957](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25224957-0284C7?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25224957)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-0D9488?logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by/4.0/)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![Data: NOAA GFS & ECMWF IFS](https://img.shields.io/badge/NWP_Data-NOAA_GFS_0.25%C2%B0_%26_ECMWF_IFS_0.25%C2%B0-0284C7)
 ![Satellite: EUMETSAT Meteosat-9](https://img.shields.io/badge/Satellite-EUMETSAT_Meteosat--9_IODC_(45.5%C2%B0E)-0F172A)
-![License: MIT](https://img.shields.io/badge/License-MIT-10B981)
 
 High-resolution (`350 DPI`) Python synoptic, dynamical, and statistical research suite investigating the rare near-equatorial **Twin Tropical Cyclones Bertrand (Southern Hemisphere, clockwise)** and **Kaani (Northern Hemisphere, counter-clockwise)** over the Indian Ocean during **7–10 December 2026** (primary EUMETSAT Meteosat-9 showcase epoch: **Wednesday 9 December 2026, 12:00 UTC**).
 
@@ -80,7 +80,9 @@ python plot_figure_4_statistics.py
 python generate_research_reports.py
 ```
 
-## How to Cite
+## How to Cite & License
+
+Licensed under **Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))** — © 2026 **L.P.T.S. Dayarathna** (*Postgraduate Institute of Agriculture, University of Peradeniya, Sri Lanka*). Any reuse, adaptation, or redistribution must cite the author and Zenodo DOI below:
 
 > **L.P.T.S. Dayarathna** (2026). *Inter-Hemispheric Dynamical Coupling and Near-Equatorial Intensification of Twin Tropical Cyclones Bertrand and Kaani in the Indian Ocean (December 2026)*. Zenodo. https://doi.org/10.5281/zenodo.25224957
 
